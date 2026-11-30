@@ -1,6 +1,6 @@
 ---
 name: requirements-grilling
-description: Interview the user about a plan, design, or feature until the important decisions, constraints, and acceptance criteria are explicit, then deliver a decision record. Use when the user asks to be grilled on, stress-test, or clarify requirements before implementation. Not for recording durable terminology or ADRs (use domain-context, or grill-with-docs to do both in one session) or for implementing the plan.
+description: Interview the user about a plan, design or feature until the important decisions, constraints and acceptance criteria are explicit, then deliver a decision record. Use when asked to grill, stress-test or clarify requirements before implementation. Not for recording terminology or ADRs (use domain-context) or for implementing the plan.
 ---
 
 # Requirements grilling
@@ -81,5 +81,6 @@ Deliver the decision record in the conversation unless the user asks for a
 file.
 
 If durable project terminology or architecture decisions emerged, offer
-`domain-context`, unless `grill-with-docs` is already running this session. Do not write repository files, create tickets, edit external
-systems, or send messages unless the user separately authorises that work.
+`domain-context`. Do not write repository files, create tickets, edit
+external systems, or send messages unless the user separately authorises that
+work.
